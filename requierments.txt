@@ -1,0 +1,6 @@
+requests
+mysql-connector-python
+python-dotenv
+APScheduler
+boto3
+python-dateutil
